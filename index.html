@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Philippe Dev | Portfólio Currículo</title>
+
+  <!-- Fontes (externo) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Ícones (externo) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+  <!-- Temas/vars CSS (externo) -->
+  <link rel="stylesheet" href="https://unpkg.com/open-props"/>
+
+  <!-- Animations (externo) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+  <!-- Seu CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="stage">
+    <div class="phone animate__animated animate__fadeInUp">
+
+      <div class="statusbar">
+        <div class="status-left">09:41</div>
+        <div class="status-right">
+          <span><i class="fa-solid fa-signal"></i></span>
+          <span><i class="fa-solid fa-wifi"></i></span>
+          <span><i class="fa-solid fa-battery-full"></i></span>
+        </div>
+      </div>
+      <div class="notch" aria-hidden="true"></div>
+
+      <!-- Tabs CSS-only -->
+      <div class="tabs">
+        <input type="radio" name="tab" id="tab-home" checked>
+        <input type="radio" name="tab" id="tab-projetos">
+        <input type="radio" name="tab" id="tab-certificados">
+        <input type="radio" name="tab" id="tab-contato">
+
+        <div class="app">
+          <div class="pages">
+
+            <!-- HOME / CURRÍCULO -->
+            <section class="page home">
+              <div class="hero">
+
+                <div class="card pad">
+                  <div class="headline">
+                    <div class="who">
+
+                      <!-- Foto arredondada (troque o src pela sua foto) -->
+                      <div class="avatar" title="Sua foto">
+                        <img src="https://picsum.photos/seed/minhafoto/300/300" alt="Foto do Philippe Dev">
+                      </div>
+
+                      <div class="title">
+                        <h1>Philippe Dev</h1>
+                        <p>
+                          25 anos • Natural de <b>Santana do Ipanema - AL</b><br>
+                          Formando em <b>analise e desenvolvimento de sistemas com foco em Programação</b> • Criando projetos para web
+                        </p>
+
+                        <div class="pillrow">
+                          <span class="pill"><i class="fa-solid fa-code"></i> HTML</span>
+                          <span class="pill"><i class="fa-solid fa-paintbrush"></i> CSS</span>
+                          <span class="pill"><i class="fa-solid fa-book"></i> Estudando: JS</span>
+                          <span class="pill"><i class="fa-brands fa-react"></i> Estudando: React</span>
+                        </div>
+                      </div>
+
+                    </div>
+                  </div>
+
+                  <div class="tagline">
+                    <b>Objetivo:</b> criar interfaces modernas e responsivas (estilo “app”), com foco em performance,
+                    design limpo e experiência de usuário. <br>
+                    <b>Diferencial:</b> organização visual, atenção aos detalhes e evolução constante dos projetos.
+                  </div>
+                </div>
+
+                <div class="card">
+                  <div class="section-title">
+                    <h2>Resumo</h2>
+                    <span>Currículo</span>
+                  </div>
+
+                  <div class="twoCol">
+                    <div class="mini">
+                      <h3><i class="fa-solid fa-graduation-cap icon"></i> Formação</h3>
+                      <p>Em formação em <b>Programação</b>. Foco em front-end e interfaces modernas.</p>
+                    </div>
+
+                    <div class="mini">
+                      <h3><i class="fa-solid fa-bolt icon"></i> O que eu faço</h3>
+                      <p>Landing pages, portfólios, UI “app-like”, componentes reutilizáveis e layouts responsivos.</p>
+                    </div>
+
+                    <div class="mini">
+                      <h3><i class="fa-solid fa-layer-group icon"></i> Stack</h3>
+                      <p><b>HTML + CSS</b> (hoje). Estudando <b>JavaScript</b> e <b>React</b> para evoluir projetos.</p>
+                    </div>
+
+                    <div class="mini">
+                      <h3><i class="fa-solid fa-star icon"></i> Meta</h3>
+                      <p>Vender bem meus projetos com um portfólio que pareça um “sistema operacional” moderno.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="card">
+                  <div class="section-title">
+                    <h2>Habilidades</h2>
+                    <span>Nível</span>
+                  </div>
+
+                  <div class="skills">
+                    <div class="skill">
+                      <b>HTML (Estrutura)</b>
+                      <span class="meter w80"><i></i></span>
+                    </div>
+                    <div class="skill">
+                      <b>CSS (UI/Responsivo)</b>
+                      <span class="meter w65"><i></i></span>
+                    </div>
+                    <div class="skill">
+                      <b>JavaScript (Estudando)</b>
+                      <span class="meter w40"><i></i></span>
+                    </div>
+                    <div class="skill">
+                      <b>React (Estudando)</b>
+                      <span class="meter w40"><i></i></span>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </section>
+
+            <!-- PROJETOS -->
+            <section class="page projetos">
+              <div class="card">
+                <div class="section-title">
+                  <h2>Projetos</h2>
+                  <span>Grid + Carrossel (CSS)</span>
+                </div>
+
+                <div class="projectWrap">
+
+                  <!-- Carrossel (CSS-only) -->
+                  <div class="carousel">
+                    <input type="radio" name="slides" id="s1" checked>
+                    <input type="radio" name="slides" id="s2">
+                    <input type="radio" name="slides" id="s3">
+                    <input type="radio" name="slides" id="s4">
+
+                    <div class="carouselInner">
+                      <div class="track autoplay">
+                        <div class="slide">
+                          <h3>Projeto 01 — Landing Page “App-like”</h3>
+                          <p>Layout estilo aplicativo, bordas arredondadas, foco em conversão e responsividade.</p>
+                          <div class="cta">
+                            <a class="btn primary" href="#"><i class="fa-brands fa-github"></i> GitHub</a>
+                            <a class="btn" href="#"><i class="fa-solid fa-globe"></i> Online</a>
+                          </div>
+                        </div>
+
+                        <div class="slide">
+                          <h3>Projeto 02 — Portfólio Minimalista</h3>
+                          <p>Seções claras, tipografia forte, cards e animações suaves apenas com CSS.</p>
+                          <div class="cta">
+                            <a class="btn primary" href="#"><i class="fa-brands fa-github"></i> GitHub</a>
+                            <a class="btn" href="#"><i class="fa-solid fa-globe"></i> Online</a>
+                          </div>
+                        </div>
+
+                        <div class="slide">
+                          <h3>Projeto 03 — Página de Produto</h3>
+                          <p>Grid de features, destaque visual e botões com microinterações (CSS-only).</p>
+                          <div class="cta">
+                            <a class="btn primary" href="#"><i class="fa-brands fa-github"></i> GitHub</a>
+                            <a class="btn" href="#"><i class="fa-solid fa-globe"></i> Online</a>
+                          </div>
+                        </div>
+
+                        <div class="slide">
+                          <h3>Projeto 04 — UI “Nubank vibe”</h3>
+                          <p>Roxo + branco, glassmorphism, cards e navegação em abas como “iPhone OS”.</p>
+                          <div class="cta">
+                            <a class="btn primary" href="#"><i class="fa-brands fa-github"></i> GitHub</a>
+                            <a class="btn" href="#"><i class="fa-solid fa-globe"></i> Online</a>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="dots" aria-label="Navegação do carrossel">
+                      <label class="dot" for="s1" title="Slide 1"></label>
+                      <label class="dot" for="s2" title="Slide 2"></label>
+                      <label class="dot" for="s3" title="Slide 3"></label>
+                      <label class="dot" for="s4" title="Slide 4"></label>
+                    </div>
+                  </div>
+
+                  <!-- Grid com fotos + links -->
+                  <div class="grid">
+
+                    <article class="pCard">
+                      <div class="pThumb" style='background-image:
+                        linear-gradient(135deg, rgba(130,10,209,.20), rgba(155,44,255,.10)),
+                        url("https://picsum.photos/seed/projetoA/900/600")'></div>
+                      <div class="pBody">
+                        <h4>Projeto A — Página de Captura</h4>
+                        <p>Design limpo, foco em CTA e estrutura bem organizada (HTML/CSS).</p>
+                        <div class="pLinks">
+                          <a class="link" href="#"><i class="fa-brands fa-github"></i> GitHub</a>
+                          <a class="link" href="#"><i class="fa-solid fa-globe"></i> Projeto Online</a>
+                        </div>
+                      </div>
+                    </article>
+
+                    <article class="pCard">
+                      <div class="pThumb" style='background-image:
+                        linear-gradient(135deg, rgba(130,10,209,.20), rgba(155,44,255,.10)),
+                        url("https://picsum.photos/seed/projetoB/900/600")'></div>
+                      <div class="pBody">
+                        <h4>Projeto B — UI de Dashboard</h4>
+                        <p>Cards, grid, hierarquia visual e estilo “app” com bordas arredondadas.</p>
+                        <div class="pLinks">
+                          <a class="link" href="#"><i class="fa-brands fa-github"></i> GitHub</a>
+                          <a class="link" href="#"><i class="fa-solid fa-globe"></i> Projeto Online</a>
+                        </div>
+                      </div>
+                    </article>
+
+                    <article class="pCard">
+                      <div class="pThumb" style='background-image:
+                        linear-gradient(135deg, rgba(130,10,209,.20), rgba(155,44,255,.10)),
+                        url("https://picsum.photos/seed/projetoC/900/600")'></div>
+                      <div class="pBody">
+                        <h4>Projeto C — Portfólio Pessoal</h4>
+                        <p>Organização em seções, animações suaves e visual premium.</p>
+                        <div class="pLinks">
+                          <a class="link" href="#"><i class="fa-brands fa-github"></i> GitHub</a>
+                          <a class="link" href="#"><i class="fa-solid fa-globe"></i> Projeto Online</a>
+                        </div>
+                      </div>
+                    </article>
+
+                    <article class="pCard">
+                      <div class="pThumb" style='background-image:
+                        linear-gradient(135deg, rgba(130,10,209,.20), rgba(155,44,255,.10)),
+                        url("https://picsum.photos/seed/projetoD/900/600")'></div>
+                      <div class="pBody">
+                        <h4>Projeto D — Página de Produto</h4>
+                        <p>Seções de benefícios, prova social e layout responsivo para mobile first.</p>
+                        <div class="pLinks">
+                          <a class="link" href="#"><i class="fa-brands fa-github"></i> GitHub</a>
+                          <a class="link" href="#"><i class="fa-solid fa-globe"></i> Projeto Online</a>
+                        </div>
+                      </div>
+                    </article>
+
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- CERTIFICADOS -->
+            <section class="page certificados">
+              <div class="card">
+                <div class="section-title">
+                  <h2>Certificados</h2>
+                  <span>Área para adicionar</span>
+                </div>
+
+                <div class="certList">
+                  <div class="cert">
+                    <div class="badge"><i class="fa-solid fa-certificate"></i></div>
+                    <div>
+                      <h4>Certificado — HTML & CSS (exemplo)</h4>
+                      <p>Inclua aqui: instituição, carga horária e ano. (Duplique este card.)</p>
+                    </div>
+                  </div>
+
+                  <div class="cert">
+                    <div class="badge"><i class="fa-solid fa-award"></i></div>
+                    <div>
+                      <h4>Certificado — Responsividade (exemplo)</h4>
+                      <p>Inclua aqui: detalhes do curso, projeto final ou validação.</p>
+                    </div>
+                  </div>
+
+                  <div class="cert">
+                    <div class="badge"><i class="fa-solid fa-star"></i></div>
+                    <div>
+                      <h4>Certificado — UI/UX (exemplo)</h4>
+                      <p>Inclua aqui: conceitos aprendidos e como aplicou nos projetos.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- CONTATO -->
+           <section class="page contato">
+  <div class="card">
+    <div class="section-title">
+      <h2>Contato</h2>
+      <span>Campos preenchidos</span>
+    </div>
+
+    <div class="form">
+      <!-- EMAIL -->
+      <div class="field">
+        <label for="email">Email</label>
+        <div class="input">
+          
+          <a href="mailto:philippetavares00@gmail.com" class="input linkbox">
+  <i class="fa-solid fa-envelope"></i>
+  <span>philippetavares00@gmail.com</span>
+</a>
+        </div>
+        <div class="hint">Email profissional para contato.</div>
+      </div>
+
+      <!-- LINKEDIN -->
+      <div class="field">
+        <label for="linkedin">LinkedIn</label>
+        <div class="input">
+          
+         <a
+  href="https://www.linkedin.com/in/philippe-tavares-472229395/"
+  target="_blank"
+  class="input linkbox"
+>
+  <i class="fa-brands fa-linkedin"></i>
+  <span>linkedin.com/in/philippe-tavares-472229395</span>
+</a>
+
+        </div>
+      </div>
+
+      <!-- INSTAGRAM -->
+      <div class="field">
+        <label for="instagram">Instagram</label>
+        <div class="input">
+          <a
+  href="https://www.instagram.com/phili2pe_tvrs"
+  target="_blank"
+  class="input linkbox"
+>
+  <i class="fa-brands fa-instagram"></i>
+  <span>@phili2pe_tvrs</span>
+</a>
+
+        </div>
+      </div>
+
+      <!-- WHATSAPP -->
+      <div class="field">
+        <label for="whats">WhatsApp</label>
+        <div class="input">
+          <a
+  href="https://wa.me/5582993079885"
+  target="_blank"
+  class="input linkbox"
+>
+  <i class="fa-brands fa-whatsapp"></i>
+  <span>(82) 99307-9885</span>
+</a>
+
+          />
+        </div>
+        <div class="hint">Contato direto via WhatsApp.</div>
+      </div>
+
+      <!-- BOTÕES DE AÇÃO -->
+      <div class="cta" style="display:grid; gap:10px;">
+        <a
+          class="btn primary center"
+          href="mailto:philippetavares00@gmail.com"
+        >
+          <i class="fa-solid fa-envelope"></i> Enviar Email
+        </a>
+
+        <a
+          class="btn center"
+          href="https://wa.me/5582993079885"
+          target="_blank"
+        >
+          <i class="fa-brands fa-whatsapp"></i> Falar no WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+          </div>
+        </div>
+
+        <div class="homebar" aria-hidden="true"></div>
+
+        <!-- Dock iOS -->
+        <nav class="dock" aria-label="Navegação">
+          <label for="tab-home"><i class="fa-solid fa-user"></i> Perfil</label>
+          <label for="tab-projetos"><i class="fa-solid fa-grid-2"></i> Projetos</label>
+          <label for="tab-certificados"><i class="fa-solid fa-certificate"></i> Certs</label>
+          <label for="tab-contato"><i class="fa-solid fa-message"></i> Contato</label>
+        </nav>
+
+      </div>
+    </div>
+  </div>
+</body>
+</html>
